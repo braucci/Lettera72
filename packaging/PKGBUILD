@@ -1,0 +1,28 @@
+# Maintainer: B. Raucci <braucci@github>
+pkgname=lettera72
+pkgver=1.1.0
+pkgrel=1
+pkgdesc="Compositore di testo monospazio giustificato a colonna fissa per email in testo semplice"
+arch=('any')
+url="https://github.com/braucci/Lettera72"
+license=('MIT')
+depends=('python' 'python-gobject' 'gtk4' 'libadwaita')
+# Build dai sorgenti locali del repository: nessun download.
+source=()
+sha256sums=()
+
+package() {
+    # ${startdir} = packaging/ ; i sorgenti stanno in ../src, ../packaging, ..
+    install -dm755 "$pkgdir/usr/share/lettera72"
+    install -Dm644 "${startdir}/../src/giustifica.py"  "$pkgdir/usr/share/lettera72/giustifica.py"
+    install -Dm644 "${startdir}/../src/lettera72.py"   "$pkgdir/usr/share/lettera72/lettera72.py"
+
+    install -Dm755 "${startdir}/lettera72"             "$pkgdir/usr/bin/lettera72"
+
+    install -Dm644 "${startdir}/io.github.braucci.lettera72.desktop" \
+        "$pkgdir/usr/share/applications/io.github.braucci.lettera72.desktop"
+    install -Dm644 "${startdir}/io.github.braucci.lettera72.svg" \
+        "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.github.braucci.lettera72.svg"
+
+    install -Dm644 "${startdir}/../LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Lettera72
+GenericName=Compositore testo giustificato
+Comment=Giustifica testo monospazio per email in testo semplice
+Exec=lettera72
+Icon=io.github.braucci.lettera72
+Terminal=false
+Categories=Utility;TextTools;GTK;
+Keywords=testo;giustifica;monospazio;email;colonne;
+StartupNotify=true

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect x="32" y="32" width="448" height="448" rx="104" fill="#0a1417"/>
+  <rect x="32" y="32" width="448" height="448" rx="104" fill="none" stroke="#6df0d2" stroke-opacity="0.18" stroke-width="2"/>
+  <!-- righe giustificate: tutte alla stessa larghezza -->
+  <g fill="#6df0d2">
+    <rect x="112" y="150" width="288" height="26" rx="13"/>
+    <rect x="112" y="206" width="288" height="26" rx="13"/>
+    <rect x="112" y="262" width="288" height="26" rx="13"/>
+    <rect x="112" y="318" width="288" height="26" rx="13"/>
+  </g>
+  <!-- ultima riga a bandiera, in oro -->
+  <rect x="112" y="374" width="168" height="26" rx="13" fill="#f7c873"/>
+</svg>

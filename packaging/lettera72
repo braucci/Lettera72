@@ -1,0 +1,3 @@
+#!/bin/sh
+# Entry point di sistema: avvia la GUI dal percorso di installazione.
+exec /usr/bin/python3 /usr/share/lettera72/lettera72.py "$@"
